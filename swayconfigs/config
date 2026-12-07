@@ -191,7 +191,7 @@ default_border pixel 2
 #shadow_blur_radius 10
 
 #Animations
-#animation_duration_ms 250
+animation_duration_ms 250
 # Window gaps
 gaps inner 3
 gaps outer 3
